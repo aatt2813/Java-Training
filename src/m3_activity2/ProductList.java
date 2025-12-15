@@ -7,6 +7,7 @@ import java.util.Set;
 public class ProductList {
 
         public static void main(String[] args) {
+        	
                 Set<String> products = new HashSet<>();
                 products.add("Laptop");
                 products.add("Monitor");
@@ -18,6 +19,7 @@ public class ProductList {
                 int choice;
 
                 do {
+                	
                         System.out.println("Select an option:");
                         System.out.println("1. Search a product");
                         System.out.println("2. Add a product");
@@ -33,9 +35,13 @@ public class ProductList {
                                         System.out.print("Enter product name to search: ");
                                         String search = input.nextLine();
                                         if (products.contains(search)) {
+                                        	
                                                 System.out.println("Product found: " + search);
+                                                
                                         } else {
+                                        	
                                                 System.out.println("Product not found!");
+                                                
                                         }
                                         break;
 
@@ -43,9 +49,13 @@ public class ProductList {
                                         System.out.print("Enter product name to add: ");
                                         String add = input.nextLine();
                                         if (products.add(add)) {
+                                        	
                                                 System.out.println("Product added: " + add);
+                                                
                                         } else {
+                                        	
                                                 System.out.println("Product already exists!");
+                                                
                                         }
                                         break;
 
@@ -53,7 +63,9 @@ public class ProductList {
                                         System.out.println("All products:");
                                         for (String product : products) {
                                                 System.out.println(product);
+                                                
                                         }
+                                        
                                         System.out.println("Total unique products: " + products.size());
                                         break;
 
@@ -63,6 +75,7 @@ public class ProductList {
 
                                 default:
                                         System.out.println("Invalid option!");
+                                        
                         }
 
                         System.out.println();
@@ -70,5 +83,7 @@ public class ProductList {
                 } while (choice != 4);
 
                 input.close();
-        }
+                
+        } // end of main
+        
 }
