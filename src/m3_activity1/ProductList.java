@@ -8,7 +8,7 @@ public class ProductList {
 
         public static void main(String[] args) {
 
-                Scanner scanner = new Scanner(System.in);
+                Scanner input = new Scanner(System.in);
 
                 // create a list of products
                 List<String> products = new ArrayList<>();
@@ -31,7 +31,7 @@ public class ProductList {
 
                 // search using for-loop
                 System.out.print("\nEnter product name to search: ");
-                String searchItem = scanner.nextLine();
+                String searchItem = input.nextLine();
 
                 boolean found = false;
                 for (String product : products) {
@@ -55,7 +55,7 @@ public class ProductList {
                         
                 }
                 
-                scanner.close();
+                input.close();
                 
         } // end of main
 
